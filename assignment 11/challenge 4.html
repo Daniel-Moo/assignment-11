@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact | My Website</title>
+  <meta name="description" content="A contact form with labelled fields for name, email, phone, subject and message.">
+</head>
+<body>
+  <main>
+    <h1>Contact Me</h1>
+    <form action="#" method="post">
+      <fieldset>
+        <legend>Your details</legend>
+        <p>
+          <label for="name">Name</label><br>
+          <input type="text" id="name" name="name" autocomplete="name" required>
+        </p>
+        <p>
+          <label for="email">Email</label><br>
+          <input type="email" id="email" name="email" autocomplete="email" required>
+        </p>
+        <p>
+          <label for="phone">Phone (optional)</label><br>
+          <input type="tel" id="phone" name="phone" autocomplete="tel">
+        </p>
+      </fieldset>
+
+      <fieldset>
+        <legend>Your message</legend>
+        <p>
+          <label for="subject">Subject</label><br>
+          <input type="text" id="subject" name="subject" required>
+        </p>
+        <p>
+          <label for="message">Message</label><br>
+          <textarea id="message" name="message" rows="6" cols="40" required></textarea>
+        </p>
+      </fieldset>
+
+      <p><button type="submit">Send message</button></p>
+    </form>
+  </main>
+</body>
+</html>
